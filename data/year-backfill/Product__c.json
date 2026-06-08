@@ -1,0 +1,132 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Product__c",
+                "referenceId": "Product__cRef1"
+            },
+            "Name": "FUSE X1",
+            "Product_Family__c": "a02HE000005vOnaYAE"
+        },
+        {
+            "attributes": {
+                "type": "Product__c",
+                "referenceId": "Product__cRef2"
+            },
+            "Name": "FUSE X2",
+            "Product_Family__c": "a02HE000005vOnaYAE"
+        },
+        {
+            "attributes": {
+                "type": "Product__c",
+                "referenceId": "Product__cRef3"
+            },
+            "Name": "FUSE X3",
+            "Product_Family__c": "a02HE000005vOnaYAE"
+        },
+        {
+            "attributes": {
+                "type": "Product__c",
+                "referenceId": "Product__cRef4"
+            },
+            "Name": "FUSE X4",
+            "Product_Family__c": "a02HE000005vOnaYAE"
+        },
+        {
+            "attributes": {
+                "type": "Product__c",
+                "referenceId": "Product__cRef5"
+            },
+            "Name": "DYNAMO X1",
+            "Product_Family__c": "a02HE000005vOnZYAU"
+        },
+        {
+            "attributes": {
+                "type": "Product__c",
+                "referenceId": "Product__cRef6"
+            },
+            "Name": "DYNAMO X2",
+            "Product_Family__c": "a02HE000005vOnZYAU"
+        },
+        {
+            "attributes": {
+                "type": "Product__c",
+                "referenceId": "Product__cRef7"
+            },
+            "Name": "DYNAMO X3",
+            "Product_Family__c": "a02HE000005vOnZYAU"
+        },
+        {
+            "attributes": {
+                "type": "Product__c",
+                "referenceId": "Product__cRef8"
+            },
+            "Name": "DYNAMO X4",
+            "Product_Family__c": "a02HE000005vOnZYAU"
+        },
+        {
+            "attributes": {
+                "type": "Product__c",
+                "referenceId": "Product__cRef9"
+            },
+            "Name": "ELECTRA X1",
+            "Product_Family__c": "a02HE000005vOnbYAE"
+        },
+        {
+            "attributes": {
+                "type": "Product__c",
+                "referenceId": "Product__cRef10"
+            },
+            "Name": "ELECTRA X2",
+            "Product_Family__c": "a02HE000005vOnbYAE"
+        },
+        {
+            "attributes": {
+                "type": "Product__c",
+                "referenceId": "Product__cRef11"
+            },
+            "Name": "ELECTRA X3",
+            "Product_Family__c": "a02HE000005vOnbYAE"
+        },
+        {
+            "attributes": {
+                "type": "Product__c",
+                "referenceId": "Product__cRef12"
+            },
+            "Name": "ELECTRA X4",
+            "Product_Family__c": "a02HE000005vOnbYAE"
+        },
+        {
+            "attributes": {
+                "type": "Product__c",
+                "referenceId": "Product__cRef13"
+            },
+            "Name": "VOLT X1",
+            "Product_Family__c": "a02HE000005vOncYAE"
+        },
+        {
+            "attributes": {
+                "type": "Product__c",
+                "referenceId": "Product__cRef14"
+            },
+            "Name": "VOLT X2",
+            "Product_Family__c": "a02HE000005vOncYAE"
+        },
+        {
+            "attributes": {
+                "type": "Product__c",
+                "referenceId": "Product__cRef15"
+            },
+            "Name": "VOLT X3",
+            "Product_Family__c": "a02HE000005vOncYAE"
+        },
+        {
+            "attributes": {
+                "type": "Product__c",
+                "referenceId": "Product__cRef16"
+            },
+            "Name": "VOLT X4",
+            "Product_Family__c": "a02HE000005vOncYAE"
+        }
+    ]
+}

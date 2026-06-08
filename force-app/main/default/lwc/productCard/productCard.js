@@ -14,6 +14,7 @@ import NAME_FIELD from '@salesforce/schema/Product__c.Name';
 import PICTURE_URL_FIELD from '@salesforce/schema/Product__c.Picture_URL__c';
 import CATEGORY_FIELD from '@salesforce/schema/Product__c.Category__c';
 import LEVEL_FIELD from '@salesforce/schema/Product__c.Level__c';
+import YEAR_FIELD from '@salesforce/schema/Product__c.Year__c';
 import MSRP_FIELD from '@salesforce/schema/Product__c.MSRP__c';
 import BATTERY_FIELD from '@salesforce/schema/Product__c.Battery__c';
 import CHARGER_FIELD from '@salesforce/schema/Product__c.Charger__c';
@@ -30,6 +31,7 @@ export default class ProductCard extends NavigationMixin(LightningElement) {
     // Exposing fields to make them available in the template
     categoryField = CATEGORY_FIELD;
     levelField = LEVEL_FIELD;
+    yearField = YEAR_FIELD;
     msrpField = MSRP_FIELD;
     batteryField = BATTERY_FIELD;
     chargerField = CHARGER_FIELD;

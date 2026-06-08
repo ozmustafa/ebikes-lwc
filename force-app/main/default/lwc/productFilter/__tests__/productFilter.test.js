@@ -107,7 +107,12 @@ describe('c-product-filter', () => {
                     levels: ['MockValue'],
                     materials: ['MockValue'],
                     maxPrice: 10000,
-                    searchKey: ''
+                    searchKey: '',
+                    // Toggling category/material/level checkboxes also lazy-initializes
+                    // the (untouched) years filter to "all years selected" - assert only
+                    // that it's an array of numbers, not its exact contents (see the
+                    // dedicated year-checkbox test below for that).
+                    years: expect.arrayContaining([expect.any(Number)])
                 }
             };
 
@@ -128,6 +133,38 @@ describe('c-product-filter', () => {
                     expectedFilters.filters.levels = [];
                     verifyFilterToggle(element, 'levels', expectedFilters);
                 });
+        });
+
+        // eslint-disable-next-line jest/expect-expect
+        it('sends message with numeric years when a year checkbox is toggled', () => {
+            const element = createElement('c-product-filter', {
+                is: ProductFilter
+            });
+            document.body.appendChild(element);
+
+            getPicklistValues.emit(mockGetPicklistValues);
+
+            return Promise.resolve().then(() => {
+                const yearCheckbox = element.shadowRoot.querySelector(
+                    '[data-filter="years"][data-value="2024"]'
+                );
+                expect(yearCheckbox).not.toBeNull();
+
+                yearCheckbox.checked = false;
+                yearCheckbox.dispatchEvent(new CustomEvent('change'));
+
+                const lastCallArgs =
+                    publish.mock.calls[publish.mock.calls.length - 1];
+                const publishedYears = lastCallArgs[2].filters.years;
+
+                // Toggled-off year (2024) must be excluded from the published filter...
+                expect(publishedYears).not.toContain(2024);
+                // ...and every remaining value must be numeric (Decimal[] on the Apex
+                // side expects numbers, not strings - see contracts/product-controller-filters.md)
+                expect(
+                    publishedYears.every((year) => typeof year === 'number')
+                ).toBe(true);
+            });
         });
 
         function verifyFilterToggle(element, filterName, expectedFilters) {
