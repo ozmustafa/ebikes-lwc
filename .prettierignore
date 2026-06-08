@@ -5,6 +5,11 @@
 **/staticresources/
 **/pageObjects/
 
+# AI dev framework: contains template/example/eval-fixture snippets that are
+# intentionally incomplete or non-standard and will fail prettier's parsers
+.claude/
+.specify/
+
 .localdevserver/
 .sf/
 .sfdx/
